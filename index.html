@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PEACE | MAU Student Safety</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="auth-screen" class="auth-screen">
+    <div class="auth-art"><div class="brand"><div class="brand-mark">P</div><div><strong>PEACE</strong><span>Campus safety network</span></div></div><div class="auth-message"><p class="eyebrow">MAU · STUDENT SAFETY</p><h1>Help should be<br><em>one tap away.</em></h1><p>Fast, location-aware emergency response for the people who make campus home.</p></div><div class="auth-quote">“A calm interface for urgent moments.”</div></div>
+    <section class="auth-card"><div class="auth-card-head"><p class="eyebrow">SECURE ACCESS</p><h2 id="auth-title">Welcome back</h2><p id="auth-subtitle">Sign in to the PEACE safety network.</p></div><form id="login-form"><label>Email address<input id="login-email" type="email" placeholder="you@mau.edu.ng" required></label><label>Password<input id="login-password" type="password" placeholder="Enter your password" required></label><button class="primary-btn" type="submit">Sign in <span>→</span></button></form><form id="register-form" class="hidden"><label>Full name<input id="register-name" placeholder="Your full name" required></label><label>Matric number<input id="register-matric" placeholder="MAU/CSC/24/001" required></label><label>Phone number<input id="register-phone" placeholder="+234..." required></label><label>Hostel name<input id="register-hostel" placeholder="Female Hostel B" required></label><label>Room number<input id="register-room" placeholder="B-204" required></label><label>University email<input id="register-email" type="email" placeholder="you@mau.edu.ng" required></label><label>Create password<input id="register-password" type="password" minlength="6" required></label><button class="primary-btn" type="submit">Create student account <span>→</span></button></form><button class="auth-switch" id="register-switch" type="button">New student? Register first</button><div class="demo-access"><small>RESPONDER ACCESS</small><div><button data-demo="security">Security Office</button><button data-demo="clinic">MAU Clinic</button></div><p>Security: security@mau.edu.ng / security123<br>Clinic: clinic@mau.edu.ng / clinic123</p></div><p class="login-error" id="login-error"></p></section>
+  </div>
+  <div class="app-shell hidden" id="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">P</div><div><strong>PEACE</strong><span>Campus safety network</span></div></div>
+      <div class="profile-mini"><div class="avatar">AB</div><div><strong>Aisha Bello</strong><span>Student · MAU/CSC/21/047</span></div><span class="online-dot"></span></div>
+      <nav class="nav"><p class="nav-label">Workspace</p><button class="nav-item active" data-view="home"><span>⌂</span> Safety overview</button><button class="nav-item" data-view="history"><span>◷</span> My alert history</button><button class="nav-item" data-view="contacts"><span>⊙</span> Trusted contacts</button><p class="nav-label">Account</p><button class="nav-item" data-view="profile"><span>◎</span> Profile & settings</button><button class="nav-item logout-item" id="logout-button"><span>↪</span> Sign out</button></nav>
+      <div class="sidebar-foot"><div class="shield">◆</div><div><strong>Protected by PEACE</strong><span>Your alert reaches the campus desk in seconds.</span></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><p class="eyebrow">FRIDAY, 21 AUGUST 2026</p><h1 id="page-title">Good morning, Aisha</h1></div><div class="top-actions"><button class="icon-btn" title="Notifications">♧<i></i></button><div class="campus-chip"><span class="pulse"></span><span>MAU Campus</span><b>⌄</b></div></div></header>
+      <div id="app-content"></div>
+    </main>
+  </div>
+  <div class="modal-backdrop hidden" id="alert-modal"><section class="alert-modal"><button class="close" id="close-modal">×</button><div class="modal-icon">!</div><p class="eyebrow danger-text">EMERGENCY ALERT</p><h2>What is happening?</h2><p class="modal-sub">Choose the closest description. Your location and student details will be shared with the MAU Safety Desk.</p><div class="type-grid" id="type-grid"><button data-type="Medical"><span>✚</span>Medical emergency</button><button data-type="Security threat"><span>⌁</span>Security threat</button><button data-type="Fire"><span>♨</span>Fire or smoke</button><button data-type="Accident"><span>⊗</span>Accident</button><button data-type="Harassment"><span>◌</span>Harassment</button><button data-type="Other"><span>⋯</span>Other</button></div><button class="send-alert" id="send-alert">Send emergency alert <span>→</span></button><p class="modal-note">Only use this for an urgent situation requiring immediate help.</p></section></div>
+  <div class="toast" id="toast"></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

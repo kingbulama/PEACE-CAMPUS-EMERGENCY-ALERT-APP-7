@@ -1,0 +1,1026 @@
+{
+  "users": [
+    {
+      "id": "u-student",
+      "name": "Aisha Bello",
+      "matric": "MAU/CSC/21/047",
+      "phone": "+234 803 441 2290",
+      "hostel": "Female Hostel B",
+      "room": "B-204",
+      "role": "student",
+      "email": "aisha.bello@mau.edu.ng",
+      "password": "student123"
+    },
+    {
+      "id": "u-admin",
+      "name": "Campus Safety Desk",
+      "matric": "",
+      "phone": "+234 806 000 1122",
+      "role": "admin",
+      "email": "safety@mau.edu.ng",
+      "password": "Admin#2026!"
+    },
+    {
+      "id": "u-security",
+      "name": "Security Office",
+      "matric": "",
+      "phone": "+234 806 000 1122",
+      "role": "security",
+      "email": "security@mau.edu.ng",
+      "password": "Security#2026!"
+    },
+    {
+      "id": "u-clinic",
+      "name": "MAU Clinic",
+      "matric": "",
+      "phone": "+234 806 000 1133",
+      "role": "clinic",
+      "email": "clinic@mau.edu.ng",
+      "password": "Clinic#2026!"
+    },
+    {
+      "id": "u-fire",
+      "name": "Fire Service",
+      "matric": "",
+      "phone": "+234 806 000 1144",
+      "role": "fire",
+      "email": "fire@mau.edu.ng",
+      "password": "Fire#2026!"
+    },
+    {
+      "id": "u-6fb4bcdd-7785-482a-8999-425d486cc844",
+      "name": "PEACE DAVI",
+      "matric": "CSC/TT/567",
+      "phone": "09088887890",
+      "hostel": "FEDMALE HOSTEL 4",
+      "room": "B65",
+      "role": "student",
+      "email": "bullyandabari@gmail.com",
+      "password": "123456789"
+    },
+    {
+      "id": "u-c51a3f65-3992-440d-80d5-15fae2f66ec7",
+      "name": "BULAMA ANDABARI LALAI",
+      "matric": "CSC/TT/567",
+      "phone": "09088887890",
+      "hostel": "FEDMALE HOSTEL 4",
+      "room": "B65",
+      "role": "student",
+      "email": "andabarb@gmail.com",
+      "password": "1234567890"
+    },
+    {
+      "id": "u-36279e6b-ff78-4ac4-a261-d096267cb676",
+      "name": "david john",
+      "matric": "csc/19u/3349",
+      "phone": "0908877765",
+      "hostel": "NANA",
+      "room": "C34",
+      "role": "student",
+      "email": "zahraddinsuleiman09@gmail.com",
+      "password": "1234567890"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "AL-2430",
+      "type": "Fire",
+      "student": "david john",
+      "matric": "csc/19u/3349",
+      "phone": "0908877765",
+      "hostel": "NANA",
+      "room": "C34",
+      "location": "NANA \u00b7 Room C34",
+      "lat": 9.346314242958398,
+      "lng": 12.501825188221655,
+      "status": "New",
+      "time": "2026-08-24T10:24:06.918479+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Security Desk, Clinic, and parent notified."
+    },
+    {
+      "id": "AL-2429",
+      "type": "Harassment",
+      "student": "PEACE DAVI",
+      "matric": "CSC/TT/567",
+      "phone": "09088887890",
+      "hostel": "FEDMALE HOSTEL 4",
+      "room": "B65",
+      "location": "FEDMALE HOSTEL 4 \u00b7 Room B65",
+      "lat": 9.346314242958398,
+      "lng": 12.501835753831907,
+      "status": "New",
+      "time": "2026-08-24T09:51:42.245846+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Security Desk, Clinic, and parent notified."
+    },
+    {
+      "id": "AL-2428",
+      "type": "Security threat",
+      "student": "Aisha Bello",
+      "matric": "MAU/CSC/21/047",
+      "phone": "+234 803 441 2290",
+      "hostel": "Female Hostel B",
+      "room": "B-204",
+      "location": "Female Hostel B \u00b7 Room B-204",
+      "lat": 9.346889691684284,
+      "lng": 12.502232237491192,
+      "status": "New",
+      "time": "2026-08-24T08:03:23.807311+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Security Desk, Clinic, and parent notified."
+    },
+    {
+      "id": "AL-2427",
+      "type": "Medical",
+      "student": "PEACE DAVI",
+      "matric": "CSC/TT/567",
+      "phone": "09088887890",
+      "hostel": "FEDMALE HOSTEL 4",
+      "room": "B65",
+      "location": "FEDMALE HOSTEL 4 \u00b7 Room B65",
+      "lat": 9.347003044676203,
+      "lng": 12.502191549611181,
+      "status": "Responding",
+      "time": "2026-08-24T07:46:46.133444+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Resolved"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Security Desk and Clinic are responding."
+    },
+    {
+      "id": "AL-2426",
+      "type": "Medical",
+      "student": "PEACE DAVI",
+      "matric": "CSC/TT/567",
+      "phone": "09088887890",
+      "hostel": "FEDMALE HOSTEL 4",
+      "room": "B65",
+      "location": "FEDMALE HOSTEL 4 \u00b7 Room B65",
+      "lat": 9.346853799727985,
+      "lng": 12.502284389323359,
+      "status": "Responding",
+      "time": "2026-08-21T19:16:09.030001+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Resolved"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Security Desk and Clinic are responding."
+    },
+    {
+      "id": "AL-2425",
+      "type": "Fire",
+      "student": "Aisha Bello",
+      "matric": "MAU/CSC/21/047",
+      "phone": "+234 803 441 2290",
+      "hostel": "Female Hostel B",
+      "room": "B-204",
+      "location": "Female Hostel B",
+      "lat": null,
+      "lng": null,
+      "status": "Responding",
+      "time": "2026-08-21T14:35:50.423106+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Resolved"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Security Desk and Clinic are responding."
+    },
+    {
+      "id": "AL-2424",
+      "type": "Other",
+      "student": "PEACE DAVI",
+      "matric": "CSC/TT/567",
+      "phone": "09088887890",
+      "hostel": "FEDMALE HOSTEL 4",
+      "room": "B65",
+      "location": "MAU Campus",
+      "lat": 9.346025,
+      "lng": 12.501629,
+      "status": "Responding",
+      "time": "2026-08-21T14:26:13.270665+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Resolved"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Security Desk and Clinic are responding."
+    },
+    {
+      "id": "AL-2423",
+      "type": "Harassment",
+      "student": "PEACE DAVI",
+      "matric": "CSC/TT/567",
+      "phone": "09088887890",
+      "hostel": "FEDMALE HOSTEL 4",
+      "room": "B65",
+      "location": "MAU Campus",
+      "lat": 9.346025,
+      "lng": 12.501629,
+      "status": "Responding",
+      "time": "2026-08-21T14:26:08.995072+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Resolved"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Security Desk and Clinic are responding."
+    },
+    {
+      "id": "AL-2422",
+      "type": "Accident",
+      "student": "PEACE DAVI",
+      "matric": "CSC/TT/567",
+      "phone": "09088887890",
+      "hostel": "FEDMALE HOSTEL 4",
+      "room": "B65",
+      "location": "MAU Campus",
+      "lat": 9.346025,
+      "lng": 12.501629,
+      "status": "Responding",
+      "time": "2026-08-21T14:26:04.567169+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Resolved"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Security Desk and Clinic are responding."
+    },
+    {
+      "id": "AL-2421",
+      "type": "Fire",
+      "student": "PEACE DAVI",
+      "matric": "CSC/TT/567",
+      "phone": "09088887890",
+      "hostel": "FEDMALE HOSTEL 4",
+      "room": "B65",
+      "location": "MAU Campus",
+      "lat": null,
+      "lng": null,
+      "status": "Responding",
+      "time": "2026-08-21T14:25:59.961997+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Resolved"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Security Desk and Clinic are responding."
+    },
+    {
+      "id": "AL-2420",
+      "type": "Medical",
+      "student": "PEACE DAVI",
+      "matric": "CSC/TT/567",
+      "phone": "09088887890",
+      "hostel": "FEDMALE HOSTEL 4",
+      "room": "B65",
+      "location": "MAU Campus",
+      "lat": 9.346025,
+      "lng": 12.501629,
+      "status": "Responding",
+      "time": "2026-08-21T14:25:00.878030+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Resolved"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Security Desk and Clinic are responding."
+    },
+    {
+      "id": "AL-2419",
+      "type": "Medical",
+      "student": "Aisha Bello",
+      "matric": "MAU/CSC/21/047",
+      "phone": "+234 803 441 2290",
+      "location": "MAU Clinic",
+      "lat": null,
+      "lng": null,
+      "status": "Resolved",
+      "time": "2026-08-21T14:02:34.162100+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Resolved"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Resolved"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Security Desk and Clinic resolved the incident.",
+      "hostel": "Female Hostel B",
+      "room": "B-204"
+    },
+    {
+      "id": "AL-2418",
+      "type": "Security threat",
+      "student": "Aisha Bello",
+      "matric": "MAU/CSC/21/047",
+      "phone": "+234 803 441 2290",
+      "location": "Main Gate",
+      "lat": null,
+      "lng": null,
+      "status": "Resolved",
+      "time": "2026-08-21T13:45:07.831848+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Resolved"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Resolved"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Security Desk and Clinic resolved the incident.",
+      "hostel": "Female Hostel B",
+      "room": "B-204"
+    },
+    {
+      "id": "AL-2417",
+      "type": "Medical",
+      "student": "Aisha Bello",
+      "matric": "MAU/CSC/21/047",
+      "phone": "+234 803 441 2290",
+      "location": "MAU Campus",
+      "lat": null,
+      "lng": null,
+      "status": "New",
+      "time": "2026-08-21T13:37:03.810261+00:00",
+      "channel": "Push + SMS",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ],
+      "response_note": "Campus response team is taking action.",
+      "hostel": "Female Hostel B",
+      "room": "B-204"
+    },
+    {
+      "id": "AL-2416",
+      "type": "Medical",
+      "student": "Aisha Bello",
+      "matric": "MAU/CSC/21/047",
+      "phone": "+234 803 441 2290",
+      "location": "MAU Campus",
+      "lat": null,
+      "lng": null,
+      "status": "Resolved",
+      "time": "2026-08-21T13:33:17.779382+00:00",
+      "channel": "Push + SMS",
+      "hostel": "Female Hostel B",
+      "room": "B-204",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ]
+    },
+    {
+      "id": "AL-2415",
+      "type": "Fire",
+      "student": "Aisha Bello",
+      "matric": "MAU/CSC/21/047",
+      "phone": "+234 803 441 2290",
+      "location": "MAU Campus",
+      "lat": null,
+      "lng": null,
+      "status": "Resolved",
+      "time": "2026-08-21T12:14:30.758252+00:00",
+      "channel": "Push + SMS",
+      "response_note": "Security Desk and Clinic resolved the incident.",
+      "hostel": "Female Hostel B",
+      "room": "B-204",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ]
+    },
+    {
+      "id": "AL-2414",
+      "type": "Accident",
+      "student": "Aisha Bello",
+      "matric": "MAU/CSC/21/047",
+      "phone": "+234 803 441 2290",
+      "location": "MAU Campus",
+      "lat": 9.346361690422317,
+      "lng": 12.501842220185917,
+      "status": "Resolved",
+      "time": "2026-08-21T09:22:44.683511+00:00",
+      "channel": "Push + SMS",
+      "hostel": "Female Hostel B",
+      "room": "B-204",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ]
+    },
+    {
+      "id": "AL-2413",
+      "type": "Medical",
+      "student": "Aisha Bello",
+      "matric": "MAU/CSC/21/047",
+      "phone": "+234 803 441 2290",
+      "location": "MAU Campus",
+      "lat": null,
+      "lng": null,
+      "status": "Resolved",
+      "time": "2026-08-21T09:17:27.392113+00:00",
+      "channel": "Push + SMS",
+      "hostel": "Female Hostel B",
+      "room": "B-204",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "+234 803 441 2290",
+          "status": "Notified"
+        }
+      ]
+    },
+    {
+      "id": "AL-2412",
+      "type": "Accident",
+      "student": "Test Student",
+      "matric": "MAU/TEST/01",
+      "phone": "+2348000000000",
+      "location": "Test Gate",
+      "lat": 10.29,
+      "lng": 9.82,
+      "status": "Resolved",
+      "time": "2026-08-21T09:08:37.915935+00:00",
+      "channel": "Push + SMS",
+      "hostel": "Not provided",
+      "room": "Not provided",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "Not provided",
+          "status": "Notified"
+        }
+      ]
+    },
+    {
+      "id": "AL-2408",
+      "type": "Medical",
+      "student": "Ibrahim Musa",
+      "matric": "MAU/ENG/22/118",
+      "phone": "+234 809 111 0064",
+      "location": "Lecture Theatre II",
+      "lat": 10.2893,
+      "lng": 9.8181,
+      "status": "Resolved",
+      "time": "2026-08-21T09:42:00Z",
+      "channel": "Push + SMS",
+      "hostel": "Not provided",
+      "room": "Not provided",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "Not provided",
+          "status": "Notified"
+        }
+      ]
+    },
+    {
+      "id": "AL-2407",
+      "type": "Security threat",
+      "student": "Chiamaka Okafor",
+      "matric": "MAU/SCI/23/031",
+      "phone": "+234 807 991 4421",
+      "location": "Female Hostel B",
+      "lat": 10.2911,
+      "lng": 9.8217,
+      "status": "Resolved",
+      "time": "2026-08-21T08:18:00Z",
+      "channel": "Push + SMS",
+      "hostel": "Not provided",
+      "room": "Not provided",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "Not provided",
+          "status": "Notified"
+        }
+      ]
+    },
+    {
+      "id": "AL-2406",
+      "type": "Fire",
+      "student": "Yusuf Abdullahi",
+      "matric": "MAU/AGR/21/202",
+      "phone": "+234 812 008 7344",
+      "location": "Science Complex",
+      "lat": 10.2876,
+      "lng": 9.8159,
+      "status": "Resolved",
+      "time": "2026-08-20T16:27:00Z",
+      "channel": "Push + SMS",
+      "hostel": "Not provided",
+      "room": "Not provided",
+      "recipients": [
+        {
+          "name": "Campus Security Desk",
+          "role": "security",
+          "detail": "+234 806 000 1122",
+          "status": "Notified"
+        },
+        {
+          "name": "MAU Clinic",
+          "role": "clinic",
+          "detail": "+234 806 000 1133",
+          "status": "Notified"
+        },
+        {
+          "name": "Fire Service",
+          "role": "fire",
+          "detail": "+234 806 000 1144",
+          "status": "Notified"
+        },
+        {
+          "name": "Parent / trusted contact",
+          "role": "parent",
+          "detail": "Not provided",
+          "status": "Notified"
+        }
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "c-1",
+      "name": "Campus Security Desk",
+      "detail": "+234 806 000 1122",
+      "kind": "Security"
+    },
+    {
+      "id": "c-2",
+      "name": "MAU Clinic",
+      "detail": "+234 806 000 1133",
+      "kind": "Medical"
+    },
+    {
+      "id": "c-4",
+      "name": "Fire Service",
+      "detail": "+234 806 000 1144",
+      "kind": "Fire"
+    },
+    {
+      "id": "c-3",
+      "name": "Trusted contact: Mum",
+      "detail": "+234 803 441 2290",
+      "kind": "Family"
+    }
+  ]
+}
